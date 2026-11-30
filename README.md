@@ -2,7 +2,7 @@
 
 > Originally built for submission to the AI Seekho Antigravity Hackathon.
 
-**Live app:** https://gharfix-capstone-bvq8.vercel.app/ · **Demo:** https://www.loom.com/share/ced16dc728b04e53920382d191875de5
+**Live app:** https://gharfix-app.vercel.app/ · **Demo:** https://www.loom.com/share/ced16dc728b04e53920382d191875de5
 
 > **Stack today:** React + Vite (frontend) · Vercel serverless functions in TypeScript (`api/`, `lib/`) · Supabase Postgres via PostgREST · Gemini (intent parsing) · OpenStreetMap Nominatim + Overpass (geocoding, provider search) · Gmail SMTP via Nodemailer · GitHub Actions (schedule) · Vitest
 
@@ -143,7 +143,7 @@ All routes are wired in one place, `lib/app.ts` (`createApp()`), used by both th
 - Apply the migrations **before** deploying code that uses them.
 - For the 15-minute reconcile, add the repository secrets `RECONCILE_URL` (e.g. `https://<app>.vercel.app/api/reconcile`) and `CRON_SECRET`. For the nightly provider scores, also `PROVIDER_SCORES_URL` (e.g. `https://<app>.vercel.app/api/provider-scores`). Scheduled workflows only run from the default branch.
 
-Deployed: the app runs on Vercel at https://gharfix-capstone-bvq8.vercel.app/.
+Deployed: the app runs on Vercel at https://gharfix-app.vercel.app/.
 
 ---
 
